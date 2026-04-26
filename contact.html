@@ -1,0 +1,367 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact - Professional Portfolio</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <!-- ========== NAVIGATION ========== -->
+  <nav id="navbar">
+    <div class="nav-container">
+      <div class="logo">PORTFOLIO<span>.</span></div>
+      <ul class="nav-menu" id="navMenu">
+        <li><a href="index.html" class="nav-link">Home</a></li>
+        <li><a href="about.html" class="nav-link">About</a></li>
+        <li><a href="projects.html" class="nav-link">Projects</a></li>
+        <li><a href="contact.html" class="nav-link active">Contact</a></li>
+      </ul>
+      <div class="hamburger" id="hamburger">
+        <span></span>
+        <span></span>
+        <span></span>
+      </div>
+    </div>
+  </nav>
+
+  <!-- ========== HERO SECTION ========== -->
+  <section class="hero" style="margin-top: 80px; min-height: auto; padding: 4rem 0;">
+    <div class="container">
+      <div class="hero-content" style="text-align: center;">
+        <h1>Get In Touch</h1>
+        <p class="hero-description" style="max-width: 600px; margin: 0 auto;">
+          Have a project in mind or just want to chat? I'd love to hear from you. 
+          Let's explore how we can work together.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== CONTACT CONTENT ========== -->
+  <section class="section">
+    <div class="container">
+      <div class="grid grid-2" style="align-items: start; gap: 3rem;">
+        <!-- Contact Information -->
+        <div>
+          <h2>Let's Connect</h2>
+          <p style="font-size: 1.1rem; margin-bottom: 2rem;">
+            Whether you have a quick question or ready to start a new project, 
+            feel free to reach out. I'll get back to you as soon as possible.
+          </p>
+
+          <div style="margin-bottom: 2rem;">
+            <div style="display: flex; align-items: flex-start; gap: 1rem; margin-bottom: 1.5rem;">
+              <div style="font-size: 1.5rem; flex-shrink: 0;">📍</div>
+              <div>
+                <!-- UPDATED: Address changed to Pune, Maharashtra -->
+                <div style="font-weight: 600; margin-bottom: 0.25rem;">Address</div>
+                <p style="margin: 0; color: var(--text-secondary);">Pune, Maharashtra, India</p>
+              </div>
+            </div>
+
+            <div style="display: flex; align-items: flex-start; gap: 1rem; margin-bottom: 1.5rem;">
+              <div style="font-size: 1.5rem; flex-shrink: 0;">📧</div>
+              <div>
+                <div style="font-weight: 600; margin-bottom: 0.25rem;">Email</div>
+                <!-- UPDATED: Email changed to omnikam752007@gmail.com -->
+                <a href="mailto:omnikam752007@gmail.com" style="color: var(--accent-color); font-weight: 500;">
+                  omnikam752007@gmail.com
+                </a>
+              </div>
+            </div>
+
+            <div style="display: flex; align-items: flex-start; gap: 1rem; margin-bottom: 1.5rem;">
+              <div style="font-size: 1.5rem; flex-shrink: 0;">📱</div>
+              <div>
+                <div style="font-weight: 600; margin-bottom: 0.25rem;">Phone</div>
+                <!-- UPDATED: Phone number changed to 8208847837 -->
+                <a href="tel:8208847837" style="color: var(--accent-color); font-weight: 500;">
+                  +91 82088 47837
+                </a>
+              </div>
+            </div>
+
+            <div style="display: flex; align-items: flex-start; gap: 1rem;">
+              <div style="font-size: 1.5rem; flex-shrink: 0;">⏰</div>
+              <div>
+                <!-- UPDATED: Availability changed to 9 AM - 5 PM -->
+                <div style="font-weight: 600; margin-bottom: 0.25rem;">Availability</div>
+                <p style="margin: 0; color: var(--text-secondary);">Mon - Fri, 9 AM - 5 PM (IST)</p>
+              </div>
+            </div>
+          </div>
+
+          <div style="padding-top: 2rem; border-top: 1px solid var(--border-light);">
+            <h3 style="margin-bottom: 1rem;">Follow Me</h3>
+            <div class="social-links">
+              <div class="social-icon" style="background-color: var(--light-bg); color: var(--text-primary); cursor: pointer; transition: var(--transition);">
+                f
+              </div>
+              <div class="social-icon" style="background-color: var(--light-bg); color: var(--text-primary); cursor: pointer; transition: var(--transition);">
+                in
+              </div>
+              <div class="social-icon" style="background-color: var(--light-bg); color: var(--text-primary); cursor: pointer; transition: var(--transition);">
+                🐦
+              </div>
+              <div class="social-icon" style="background-color: var(--light-bg); color: var(--text-primary); cursor: pointer; transition: var(--transition);">
+                📧
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Contact Form -->
+        <div class="card" style="background-color: var(--light-bg); border: none; padding: 2.5rem;">
+          <form id="contactForm">
+            <div class="form-group">
+              <label for="name">Full Name *</label>
+              <input type="text" id="name" name="name" placeholder="John Doe" required>
+            </div>
+
+            <div class="form-group">
+              <label for="email">Email Address *</label>
+              <input type="email" id="email" name="email" placeholder="john@example.com" required>
+            </div>
+
+            <div class="form-group">
+              <label for="phone">Phone Number</label>
+              <input type="tel" id="phone" name="phone" placeholder="+1 (234) 567-890">
+            </div>
+
+            <div class="form-group">
+              <label for="subject">Subject *</label>
+              <input type="text" id="subject" name="subject" placeholder="Project Inquiry" required>
+            </div>
+
+            <div class="form-group">
+              <label for="projectType">Project Type</label>
+              <input type="text" id="projectType" name="projectType" placeholder="e.g., Web Design, Branding">
+            </div>
+
+            <div class="form-group">
+              <label for="message">Message *</label>
+              <textarea id="message" name="message" placeholder="Tell me about your project or idea..." required></textarea>
+            </div>
+
+            <div class="form-group" style="display: flex; align-items: center; gap: 0.5rem;">
+              <input type="checkbox" id="terms" name="terms" style="width: auto; padding: 0;" required>
+              <label for="terms" style="margin: 0; font-size: 0.9rem;">
+                I agree to the terms and conditions
+              </label>
+            </div>
+
+            <button type="submit" class="btn btn-primary" style="width: 100%; margin-top: 1rem;">
+              Send Message
+            </button>
+
+            <p style="text-align: center; font-size: 0.85rem; color: var(--text-secondary); margin-top: 1rem;">
+              * Required fields
+            </p>
+          </form>
+
+          <!-- Success Message (Hidden by default) -->
+          <div id="successMessage" style="display: none; background-color: #d4edda; border: 1px solid #c3e6cb; color: #155724; padding: 1rem; border-radius: 4px; text-align: center;">
+            <p style="margin: 0; font-weight: 600;">Thank you for your message!</p>
+            <p style="margin: 0.5rem 0 0; font-size: 0.9rem;">I'll get back to you soon.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== ALTERNATE CONTACT METHODS ========== -->
+  <section class="section section-light">
+    <div class="container">
+      <h2 style="text-align: center; margin-bottom: 3rem;">Other Ways to Connect</h2>
+      <div class="grid grid-3">
+        <div class="card">
+          <div class="card-icon" style="font-size: 2rem;">💬</div>
+          <div class="card-title">Live Chat</div>
+          <p>
+            Chat with me in real-time. I'm usually available during business hours 
+            and love to discuss project ideas.
+          </p>
+          <a href="#" class="btn btn-secondary" style="display: block; text-align: center; margin-top: 1rem;">
+            Start Chat
+          </a>
+        </div>
+
+        <div class="card">
+          <div class="card-icon" style="font-size: 2rem;">📅</div>
+          <div class="card-title">Schedule Meeting</div>
+          <p>
+            Book a time that works best for you. I offer free 30-minute discovery calls 
+            to discuss your project needs.
+          </p>
+          <a href="#" class="btn btn-secondary" style="display: block; text-align: center; margin-top: 1rem;">
+            Schedule Call
+          </a>
+        </div>
+
+        <div class="card">
+          <div class="card-icon" style="font-size: 2rem;">📄</div>
+          <div class="card-title">Download Resume</div>
+          <p>
+            Interested in my background and experience? Download my resume for 
+            a detailed overview of my skills and work history.
+          </p>
+          <a href="#" class="btn btn-secondary" style="display: block; text-align: center; margin-top: 1rem;">
+            Download
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== FAQ SECTION ========== -->
+  <section class="section">
+    <div class="container">
+      <h2 style="text-align: center; margin-bottom: 3rem;">Frequently Asked Questions</h2>
+      <div style="max-width: 800px; margin: 0 auto;">
+        <div class="card" style="margin-bottom: 1.5rem;">
+          <div class="project-title" style="margin-bottom: 0.75rem;">What are your typical project timelines?</div>
+          <p style="margin: 0; color: var(--text-secondary);">
+            Project timelines vary depending on scope and complexity. Most projects 
+            range from 2-8 weeks. We'll establish a detailed timeline during the discovery phase.
+          </p>
+        </div>
+
+        <div class="card" style="margin-bottom: 1.5rem;">
+          <div class="project-title" style="margin-bottom: 0.75rem;">Do you offer retainer services?</div>
+          <p style="margin: 0; color: var(--text-secondary);">
+            Yes! I offer flexible retainer packages for ongoing support and maintenance. 
+            This is great for continuous improvements and updates to existing projects.
+          </p>
+        </div>
+
+        <div class="card" style="margin-bottom: 1.5rem;">
+          <div class="project-title" style="margin-bottom: 0.75rem;">What's your process for new projects?</div>
+          <p style="margin: 0; color: var(--text-secondary);">
+            I start with a discovery call to understand your goals, audience, and requirements. 
+            Then I create proposals, prototypes, and iterate based on your feedback.
+          </p>
+        </div>
+
+        <div class="card">
+          <div class="project-title" style="margin-bottom: 0.75rem;">Can you work with international clients?</div>
+          <p style="margin: 0; color: var(--text-secondary);">
+            Absolutely! I work with clients worldwide across different time zones. 
+            Communication is key, and I'm flexible with meeting times.
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== FOOTER ========== -->
+  <footer>
+    <div class="container">
+      <div class="footer-content">
+        <div class="footer-section">
+          <h4>About</h4>
+          <p>A professional portfolio showcasing modern design principles and clean code practices.</p>
+        </div>
+
+        <div class="footer-section">
+          <h4>Quick Links</h4>
+          <div class="footer-links">
+            <a href="index.html" class="footer-link">Home</a>
+            <a href="about.html" class="footer-link">About</a>
+            <a href="projects.html" class="footer-link">Projects</a>
+            <a href="contact.html" class="footer-link">Contact</a>
+          </div>
+        </div>
+
+        <div class="footer-section">
+          <h4>Connect</h4>
+          <div class="social-links">
+            <div class="social-icon">f</div>
+            <div class="social-icon">in</div>
+            <div class="social-icon">🐦</div>
+            <div class="social-icon">📧</div>
+          </div>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p>&copy; 2024 Portfolio. All rights reserved. | Designed & developed with care</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ========== SCRIPT ========== -->
+  <script>
+    // Mobile menu toggle
+    const hamburger = document.getElementById('hamburger');
+    const navMenu = document.getElementById('navMenu');
+    const navLinks = document.querySelectorAll('.nav-link');
+
+    hamburger.addEventListener('click', () => {
+      navMenu.classList.toggle('active');
+      hamburger.classList.toggle('active');
+    });
+
+    navLinks.forEach(link => {
+      link.addEventListener('click', () => {
+        navMenu.classList.remove('active');
+        hamburger.classList.remove('active');
+      });
+    });
+
+    // Navbar scroll effect
+    const navbar = document.getElementById('navbar');
+    window.addEventListener('scroll', () => {
+      if (window.scrollY > 50) {
+        navbar.classList.add('scrolled');
+      } else {
+        navbar.classList.remove('scrolled');
+      }
+    });
+
+    // Active navigation link based on current page
+    const currentLocation = location.pathname.split('/').pop() || 'index.html';
+    navLinks.forEach(link => {
+      if (link.getAttribute('href') === currentLocation) {
+        link.classList.add('active');
+      } else {
+        link.classList.remove('active');
+      }
+    });
+
+    // Form submission (UI only, no backend)
+    const contactForm = document.getElementById('contactForm');
+    const successMessage = document.getElementById('successMessage');
+
+    if (contactForm) {
+      contactForm.addEventListener('submit', (e) => {
+        e.preventDefault();
+        
+        // Show success message
+        contactForm.style.display = 'none';
+        successMessage.style.display = 'block';
+        
+        // Reset form after 3 seconds and hide message
+        setTimeout(() => {
+          contactForm.reset();
+          contactForm.style.display = 'block';
+          successMessage.style.display = 'none';
+        }, 3000);
+      });
+    }
+
+    // Social icons hover effect
+    const socialIcons = document.querySelectorAll('.social-icon');
+    socialIcons.forEach(icon => {
+      icon.addEventListener('mouseenter', function() {
+        this.style.backgroundColor = 'var(--accent-color)';
+        this.style.color = 'var(--white)';
+      });
+      icon.addEventListener('mouseleave', function() {
+        this.style.backgroundColor = 'rgba(255, 255, 255, 0.1)';
+        this.style.color = 'var(--white)';
+      });
+    });
+  </script>
+</body>
+</html>
